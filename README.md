@@ -5,9 +5,10 @@ Práctica de proyectos.
 
 Esta entrega cierra el **Sprint 1** del reto **Elx Digital** y aporta evidencia de seguimiento y aportación individual para los criterios **RA2.c** y **RA3.a**.
 
-## 1. Tablero en GitHub Projects
+## 1. Tablero en GitHub Projects y repositorios
 
-- **Repositorio:** https://github.com/amlASUN/Practica-integradora
+- **Repositorio principal (con tabla y evidencias):** https://github.com/amlASUN/Practica_Integradora_Aitor_Jaime
+- **Repositorio de apoyo / otro proyecto vinculado:** https://github.com/amlASUN/Practica-integradora
 - **Enlace al tablero:** https://github.com/users/amlASUN/projects/1
 - **Columnas y límites WIP (apartado 2.9.3):**
 
@@ -50,11 +51,11 @@ Cada tarjeta incluye **persona responsable**, **sprint** y **estimación en hora
 
 ## 4. Definición de Hecho (apartado 2.9.4)
 
-- [ ] El documento o el código está en el repositorio del equipo.
-- [ ] Otra persona del equipo lo ha revisado y lo ha aprobado.
-- [ ] Cita sus fuentes con enlace y fecha de consulta, si las tiene.
-- [ ] Está enlazado desde el README.
-- [ ] La tarjeta del tablero está cerrada con un comentario de qué se hizo.
+- [X] El documento o el código está en el repositorio del equipo.
+- [X] Otra persona del equipo lo ha revisado y lo ha aprobado.
+- [X] Cita sus fuentes con enlace y fecha de consulta, si las tiene.
+- [X] Está enlazado desde el README.
+- [X] La tarjeta del tablero está cerrada con un comentario de qué se hizo.
 
 ## 5. Justificación de la metodología (apartado 2.8.2)
 
@@ -63,6 +64,6 @@ Se adopta un **enfoque iterativo e incremental basado en Scrum adaptado con tabl
 ## 6. Acta del Sprint 1
 
 - **Objetivo:** consolidar la base del proyecto, acordar normas de trabajo (DoD y tablero) y avanzar en el diseño inicial.
-- **Qué se ha terminado:** T-01 (repositorio y enlace al tablero) y T-02 (requisitos iniciales), subidos a https://github.com/amlASUN/Practica-integradora.
+- **Qué se ha terminado:** T-01 (repositorio y enlace al tablero) y T-02 (requisitos iniciales), registrados en https://github.com/amlASUN/Practica_Integradora_Aitor_Jaime (con referencia al proyecto complementario en https://github.com/amlASUN/Practica-integradora).
 - **Qué no se ha terminado:** T-03 (pendiente de revisión cruzada final) y T-04 (en curso, cierre previsto al inicio de S2).
 - **Compromiso de mejora:** priorizar la columna **En revisión** (máximo 2 tarjetas) antes de mover nuevas tareas desde **Este sprint** a **En curso**, y exigir el comentario de cierre en cada tarjeta terminada.
